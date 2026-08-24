@@ -1,0 +1,3 @@
+1. Complete backend api 
+2. API calling using axios 
+3. add loading animations as well 
