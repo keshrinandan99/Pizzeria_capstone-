@@ -2,8 +2,9 @@
 
 Full-stack pizza ordering application.
 
-[![Watch Demo](https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg)](https://drive.google.com/file/d/15RVmwm7agUGsQzSva1iGWh5PLnRjmK24/view)
+[Demo Video](https://drive.google.com/file/d/15RVmwm7agUGsQzSva1iGWh5PLnRjmK24/view?usp=sharing)
 
+<video controls src="pizzeria.webm" title="Title"></video>
 ## Tech Stack
 
 - **Backend**: Express.js, MongoDB (Mongoose)
