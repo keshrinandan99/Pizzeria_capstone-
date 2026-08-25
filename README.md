@@ -2,7 +2,7 @@
 
 Full-stack pizza ordering application.
 
-[Demo Video](https://drive.google.com/file/d/15RVmwm7agUGsQzSva1iGWh5PLnRjmK24/view?usp=sharing)
+[Demo Video](https://drive.google.com/file/d/1r9C-FPZPyIoTM2ldarSG1T-HlL5pIHMh/view?usp=sharing)
 
 <video controls src="pizzeria.webm" title="Title"></video>
 ## Tech Stack

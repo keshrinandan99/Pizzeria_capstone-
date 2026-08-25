@@ -88,12 +88,12 @@ function BuildYourPizza() {
               >
                 <td className="p-3">
                   <div className="w-16 h-16 flex items-center justify-center text-4xl bg-white rounded-md border border-gray-200">
-                    <img src={t.image} alt={t.name} />
+                    <img src={t.image} alt={t.tname} />
                   </div>
                 </td>
                 <td className="p-3">
                   <b className="text-gray-800">
-                    {t.name} &nbsp; ₹{t.price}
+                    {t.tname} &nbsp; ₹{t.price}
                   </b>
                 </td>
                 <td className="p-3">

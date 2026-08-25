@@ -21,7 +21,7 @@ export const toppingsData=[
     "id": 104,
     "tname": "Black olive",
     "price": 50,
-    "image": "https://thumb7.shutterstock.com/display_pic_with_logo/137002/244097551/stock-photo-black-cut-olive-rings-isolated-on-white-244097551.jpg"
+    "image": "https://media.istockphoto.com/id/982436276/photo/marinated-slices-black-olives-isolated-on-white-background-top-view.jpg?s=2048x2048&w=is&k=20&c=2LPtv5bv_NTIL0seShQ-4-ZrF4EwBHVIHn8eTZRzKuo="
   },
   {
     "id": 105,
