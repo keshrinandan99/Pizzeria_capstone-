@@ -8,11 +8,11 @@ export const CartProvider=({children})=>{
 
     const addToCart=(pizza)=>{
         setCart((prev)=>{
-            const existingPizza = prev.find((item) => item.id === pizza.id);
+            const existingPizza = prev.find((item) => (item._id === pizza._id || item.id === pizza.id));
 
             if (existingPizza) {
                 return prev.map((item) =>
-                    item.id === pizza.id
+                    (item._id === pizza._id || item.id === pizza.id)
                         ? { ...item, quantity: item.quantity + 1 }
                         : item
                 );
@@ -23,7 +23,7 @@ export const CartProvider=({children})=>{
     }
     const updateQuantity=(id, delta)=>{
         setCart((prev)=>prev
-            .map((item) => item.id === id
+            .map((item) => (item._id === id || item.id === id)
                 ? { ...item, quantity: item.quantity + delta }
                 : item
             )
@@ -31,7 +31,7 @@ export const CartProvider=({children})=>{
         );
     }
     const removeFromCart=(id)=>{
-        setCart((prev)=>prev.filter((item)=>item.id!==id))
+        setCart((prev)=>prev.filter((item)=>(item._id !== id && item.id !== id)))
     }
     const clearCart=()=>{
         setCart([]);
