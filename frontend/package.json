@@ -12,6 +12,7 @@
   "dependencies": {
     "@react-navigation/native": "^7.3.17",
     "@tailwindcss/vite": "^4.3.3",
+    "axios": "^1.19.0",
     "bootstrap": "5.3.8",
     "lucide-react": "^1.33.0",
     "react": "^19.2.8",
