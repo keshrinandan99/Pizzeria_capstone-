@@ -2,7 +2,7 @@
 
 Full-stack pizza ordering application.
 
-[Demo Video](https://drive.google.com/file/d/15RVmwm7agUGsQzSva1iGWh5PLnRjmK24/view?usp=sharing)
+[![Watch Demo](https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg)](https://drive.google.com/file/d/15RVmwm7agUGsQzSva1iGWh5PLnRjmK24/view)
 
 ## Tech Stack
 
