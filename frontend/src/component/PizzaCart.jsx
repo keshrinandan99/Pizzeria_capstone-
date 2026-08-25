@@ -1,5 +1,3 @@
-import React from 'react'
-
 function PizzaCart({ pizza, onAddToCart }) {
   return (
     <article className="flex h-full flex-col gap-4 border-b border-gray-200 p-5 sm:flex-row sm:justify-between ">

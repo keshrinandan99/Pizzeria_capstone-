@@ -1,5 +1,3 @@
-import React from 'react'
-
 function Footer() {
   return (
     <footer className=' flex justify-center items-center border-t border-gray-300 pt-4 bg-[#F7F9FB]'>

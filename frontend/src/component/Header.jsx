@@ -1,8 +1,7 @@
-import React from 'react'
 import { NavLink, useNavigate } from 'react-router-dom'
 import PizzeriaLogo from '../assets/PizzeriaLogo.png'
 import {ShoppingCart} from 'lucide-react'
-import { useCart } from '../contexts/CartContext'
+import { useCart } from '../contexts/useCart'
 function Header() {
   const navigate = useNavigate();
     const handleNavigation=()=>{

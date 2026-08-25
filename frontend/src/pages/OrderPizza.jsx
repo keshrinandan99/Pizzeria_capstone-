@@ -1,6 +1,6 @@
-import React, { useState, useEffect } from 'react'
+import { useState, useEffect } from 'react'
 import PizzaCart from '../component/PizzaCart'
-import { useCart } from '../contexts/CartContext'
+import { useCart } from '../contexts/useCart'
 import { fetchProducts } from '../services/api'
 
 function OrderPizza() {

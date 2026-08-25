@@ -1,11 +1,10 @@
-import React, { useState, useMemo, useEffect } from 'react'
+import { useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { useCart } from '../contexts/CartContext'
+import { useCart } from '../contexts/useCart'
 import { fetchIngredients } from '../services/api'
 
 function BuildYourPizza() {
   const [flags, setFlags] = useState({})
-  const [confirmedTotal, setConfirmTotal] = useState(null)
   const [ingredients, setIngredients] = useState([])
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState(null)
@@ -43,13 +42,9 @@ function BuildYourPizza() {
     }))
   }
 
-  const liveTotal = useMemo(
-    () =>
-      ingredients.reduce(
-        (sum, t) => sum + (flags[t._id] ? t.price : 0),
-        0
-      ),
-    [flags, ingredients]
+  const liveTotal = ingredients.reduce(
+    (sum, topping) => sum + (flags[topping._id] ? topping.price : 0),
+    0
   )
 
   if (loading) {
@@ -129,7 +124,7 @@ function BuildYourPizza() {
         </button>
 
         <h6 className="text-base font-bold text-gray-800">
-          Total Price: ₹{confirmedTotal !== null ? confirmedTotal : liveTotal}
+          Total Price: ₹{liveTotal}
         </h6>
       </div>
     </div>

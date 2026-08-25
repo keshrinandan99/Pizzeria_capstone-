@@ -1,5 +1,5 @@
 import { Minus, Plus, Trash2 } from "lucide-react";
-import { useCart } from "../contexts/CartContext";
+import { useCart } from "../contexts/useCart";
 import { useState } from "react";
 import UserModal from "../component/UserModal";
 import toast from 'react-hot-toast';
